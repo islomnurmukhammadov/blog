@@ -1,0 +1,13 @@
+__py_cache__/
+*.py[cod]
+*.egg-info/
+
+.venv/
+
+.env
+.env.*
+*.log
+data/
+.idea/
+
+.coverage
